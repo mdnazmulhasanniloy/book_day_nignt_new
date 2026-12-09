@@ -4,10 +4,10 @@
   "description": "The Scheduler Service of the application",
   "main": "./dist/index.js",
   "scripts": {
-    "build": "node initiate && sh scripts/build.sh",
+    "build": "node initiate && node initiate && sh scripts/build.sh",
     "test": "tsx --test \"src/**/*.test.ts\"",
-    "start": "node initiate && node ./dist/index.js",
-    "dev": "node initiate && npx prisma generate && nodemon",
+    "start": "node initiate && node initiate && node ./dist/index.js",
+    "dev": "node initiate && node initiate && npx prisma generate && nodemon",
     "format": "prettier --write \"src/**/*.ts\"",
     "lint": "eslint \"src/**/*.{ts,js}\" --quiet"
   },
